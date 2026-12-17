@@ -32,7 +32,7 @@ description: Robotics researcher working on open-world manipulation, world model
   <div class="home-content">
     <section id="about" class="intro-section">
       <h2>About</h2>
-      <p>I am currently working as a VLA model researcher at Lumos Robotics, where I focus on robot manipulation and long-horizon tasks. My recent work includes depth-modality integration for VLA models, mask-guided object-centric manipulation, and improving non-Markovian long-horizon task execution through subtask decomposition and high-level memory modules. More broadly, I am interested in physical world models, VLA models, and robot learning that can understand and interact with the physical world.</p>
+      <p>I am an Embodied AI Engineer and founding member at Oak Robotics in Hong Kong. I build teleoperation systems for dexterous manipulation and use behavior cloning to evaluate robotic hand designs. Previously, I developed vision-language-action (VLA) models at Lumos Robotics for object-centric manipulation and long-horizon tasks. My research interests include physical world models, VLA models, and robot learning.</p>
       <p>I am seeking PhD opportunities in robotics, especially around physical world models, VLA models, and other related areas.</p>
     </section>
 
@@ -93,8 +93,12 @@ description: Robotics researcher working on open-world manipulation, world model
       <h2>Working Experience and Internships</h2>
       <div class="timeline experience-list">
         <div>
-          <span>2025/12-now</span>
-          <p><strong>Embodied AI Researcher</strong>, Lumos Robotics, Suzhou</p>
+          <span>2026/11-now</span>
+          <p><strong>Embodied AI Engineer and Founding Member</strong>, Oak Robotics, Hong Kong</p>
+        </div>
+        <div>
+          <span>2025/12-2026/08</span>
+          <p><strong>Embodied AI Engineer</strong>, Lumos Robotics, Suzhou</p>
         </div>
         <div>
           <span>2024/08-2024/12</span>
