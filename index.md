@@ -8,7 +8,7 @@ description: Robotics researcher working on open-world manipulation, world model
   <aside class="profile-panel">
     <img class="portrait" src="/images/avatar.jpg" alt="Portrait of Xiaotong Li">
     <h1>Xiaotong Li</h1>
-    <p>Robotics researcher interested in world models, VLA models, and robot learning.</p>
+    <p>Robotics researcher interested in dexterous manipulation and robot learning.</p>
     <div class="profile-links">
       <a class="profile-link" href="/uploads/cv.pdf">
         <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M14 2H7a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7z"></path><path d="M14 2v5h5"></path><path d="M9 13h6"></path><path d="M9 17h6"></path><path d="M9 9h1"></path></svg>
