@@ -101,10 +101,6 @@ description: Robotics researcher working on open-world manipulation, world model
           <p><strong>Embodied AI Engineer</strong>, Lumos Robotics, Suzhou</p>
         </div>
         <div>
-          <span>2024/08-2024/12</span>
-          <p><strong>Research Intern</strong>, TU Delft Autonomous Multi-Robots Lab, Delft</p>
-        </div>
-        <div>
           <span>2023/07-2023/08</span>
           <p><strong>ROS Engineer</strong>, Bayer Crop Science, Shanghai</p>
         </div>
